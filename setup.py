@@ -8,4 +8,5 @@ setup(name='dmlutils',
       author_email='Matthew.Hartley@jic.ac.uk',
       license='MIT',
       packages=['dmlutils'],
+      install_requires=['dtoolcore'],
       zip_safe=False)
